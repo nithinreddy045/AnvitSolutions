@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anvit Solutions</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+</head>
+
+
+
+
+
+<body>
+
+<!-- ✅ Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top" id="mainNavbar">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center mx-4" href="#">
+      <img src="./images/Capture .png" alt="Anvit Logo" width="150" height="45" class="me-2">
+      <!-- <span class="d-flex flex-column lh-1 fw-bold">
+        <span class="anvit-blue" style="font-weight: bolder;">ANVIT</span>
+        <span class="anvit-green" style="font-size: x-small;">SOLUTIONS</span>
+      </span> -->
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item px-3" ><a class="nav-link" id="color2" href="index.html">Home</a></li>
+        <li class="nav-item px-3"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item px-3 position-relative">
+              <div class="services-wrapper">
+                <a class="nav-link services-link" href="#services">
+                  Services<span class="toggle-icon"></span>
+                </a>
+                <ul class="dropdown">
+                  <li><a href="softwaredevelopment.html">Software Development</a></li>
+                  <li><a href="cybersecurety.html">Cyber Security</a></li>
+                  <li><a href="artificialintellegence.html">Artificial Intellegence</a></li>
+                  <li><a href="gismapping.html">GIS Mapping</a></li>
+                  <li><a href="telecom.html">Telecom</a></li>
+                  <li><a href="staff.html">Staff Augmentation Services</a></li>
+                  <li><a href="webdevelopment.html">Web Development</a></li>
+                  <li><a href="medicalcode.html">Medical Codeing & Medical Billing</a></li>
+                  <li><a href="healthcare.html">Health Care</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="nav-item px-3"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item px-3"><a class="nav-link" href="career.html">Career</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-outline-success px-4  mx-4 fw-semibold">Get Started</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ✅ Hero Section -->
+<section class="hero d-flex align-items-center justify-content-center text-center">
+
+  <ul class="floating-particles">
+  <li></li><li></li><li></li><li></li><li></li>
+  <li></li><li></li><li></li><li></li><li></li>
+</ul>
+
+
+  <div class="container">
+    <h1 id="line1" class="animated-line fw-bold mb-3"></h1>
+    <h2 id="line2" class="animated-line fw-bold highlight mb-4"></h2>
+    <a href="#contact" class="btn btn-success btn-lg px-5 fade-in-btn" style="display: none;">Get Started</a>
+  </div>
+</section>
+
+
+<!-- ✅ Responsive About Section -->
+<section id="about" class="py-5 text-white" style="background-color: #0A0A1A;">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Image First on Mobile, Last on Desktop -->
+      <div class="col-12 col-md-6 mb-4 mb-md-0 order-1 order-md-2" data-aos="fade-right">
+        <img src="./images/about.jpg" class="img-fluid rounded shadow animate__animated animate__bounce" alt="Team Image">
+      </div>
+
+      <!-- Text Section -->
+      <div class="col-12 col-md-6 order-2 order-md-1" data-aos="fade-left">
+        <h3 class="fw-bold mb-3 about">About Us</h3>
+        <h2 id="color">Empowering Innovation: ANVIT SOLUTIONS - Your Trusted Technology Partner</h2>
+        <p id="color1">ANVIT SOLUTIONS is a renowned technology services and consulting company based in the vibrant city of Hyderabad. With a commitment to excellence and a passion for innovation, we empower businesses to thrive in the digital age through cutting-edge technology solutions and strategic consulting services.</p>
+        <h4 id="color">Transform Your Business with ANVIT SOLUTIONS</h4>
+        <p id="color1">
+          Partner with ANVIT SOLUTIONS on a journey of innovation and growth. Whether you're a startup looking to disrupt the market or an established enterprise seeking to stay ahead of the competition, we have the expertise and resources to help you achieve your goals. Contact us today to learn more about our services and how we can be your trusted technology partner in Hyderabad and beyond.
+        </p>
+        <a href="about.html" class="btn btn-success mt-3">Learn more</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ✅ Services Section -->
+<section id="services" class="py-5 text-white">
+  <div class="container">
+    <h2 class="text-center mb-5" id="color">Services</h2>
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-up" data-aos-delay="0">
+        <div class="card service-card text-center h-100" id="border">
+          <div class="card-body">
+            <i class="bi bi-code-slash display-4 mb-3 anvit-green"></i>
+            <h5 class="fw-bold" id="color">Software Development</h5>
+            <p >At ANVIT SOLUTIONS, we provide end-to-end software development services tailored to your unique business needs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-up" data-aos-delay="200">
+        <div class="card service-card text-center h-100" id="border">
+          <div class="card-body">
+            <i class="bi bi-person-check-fill display-4 mb-3 text-primary"></i>
+            <h5 class="fw-bold" id="color">IT Consulting</h5>
+            <p >At ANVIT SOLUTIONS, we empower businesses to make smarter technology decisions with our expert IT consulting services.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-up" data-aos-delay="400">
+        <div class="card service-card text-center h-100" id="border">
+          <div class="card-body">
+            <i class="bi bi-cloud-fill display-4 mb-3 text-info"></i>
+            <h5 class="fw-bold" id="color">Cloud Solutions</h5>
+            <p >At ANVIT SOLUTIONS, we deliver end-to-end cloud solutions that empower your business with flexibility, performance, and resilience.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12" data-aos="fade-up" data-aos-delay="600">
+        <div class="card service-card text-center h-100" id="border">
+          <div class="card-body">
+            <i class="bi bi-graph-up-arrow display-4 mb-3 anvit-green"></i>
+            <h5 class="fw-bold" id="color">Data Analytics</h5>
+            <p>At ANVIT SOLUTIONS, we help organizations unlock the power of their data to drive smarter decisions, uncover hidden patterns, and fuel innovation.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-5 custom-image-section" id="project">
+  <div class="container">
+   <h2 class="text-white fw-bold mb-5 text-center">Our Expertise</h2>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Repeatable Card Structure -->
+      <div class="col-md-4 d-flex">
+        <div class="flip-card w-100">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <i class="bi bi-code-slash display-4 mb-3 text-accent" style="color: #00c7e6;"></i>
+              <h5 class="fw-bold">Software Development</h5>
+            </div>
+            <div class="flip-card-back">
+              <h5 class="fw-bold mb-3">Software Development</h5>
+              <p>We specialize in end-to-end software development that transforms your ideas into intelligent, scalable, and efficient digital products. From initial concept and UI/UX design to development, testing, and deployment, our team ensures every solution is robust, secure, and aligned with your business goals. Whether it’s web applications, enterprise software, or custom platforms, we build solutions that evolve with your organization and deliver long-term value.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="flip-card w-100">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <i class="bi bi-cloud-arrow-up-fill display-4 mb-3 text-accent" style="color: #00c7e6;"></i>
+              <h5 class="fw-bold">Cloud Solutions</h5>
+            </div>
+            <div class="flip-card-back">
+              <h5 class="fw-bold mb-3">Cloud Solutions</h5>
+              <p>Secure, scalable, and optimized cloud services for modern businesses.Unlock the full potential of the cloud with our tailored cloud solutions designed for performance, agility, and cost-efficiency. Whether you're migrating legacy systems, building cloud-native applications, or optimizing multi-cloud environments, we ensure a seamless transition and ongoing support. Our services empower businesses to innovate faster, scale effortlessly, and stay resilient in a competitive digital world.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="flip-card w-100">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <i class="bi bi-bar-chart-fill display-4 mb-3 text-accent" style="color: #00c7e6;"></i>
+              <h5 class="fw-bold">E-Governance</h5>
+            </div>
+            <div class="flip-card-back">
+              <h5 class="fw-bold mb-3">E-Governance</h5> 
+              <p>Empowering government institutions through technology.We design and develop user-friendly, accessible, and secure government portals and websites that serve as centralized hubs for information, services, and resources. These platforms streamline communication between government bodies and citizens, enabling features like online service applications, real-time status tracking, grievance redressal, and document management.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="flip-card w-100">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <i class="bi bi-cpu-fill display-4 mb-3 text-accent" style="color: #00c7e6;"></i>
+              <h5 class="fw-bold">Health Care</h5>
+            </div>
+            <div class="flip-card-back">
+              <h5 class="fw-bold mb-3">Health Care</h5>
+              <p>Driving efficiency and accuracy in the healthcare ecosystem. AscusTech provides end-to-end medical coding, billing, and compliance solutions designed to optimize healthcare revenue cycles and ensure regulatory adherence. Our services include ICD and CPT coding, claims processing, audit support, and compliance checks, all managed by certified professionals with deep domain expertise.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="flip-card w-100">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <i class="bi bi-phone-vibrate-fill display-4 mb-3 text-accent" style="color: #00c7e6;"></i>
+              <h5 class="fw-bold">Telecom Services</h5>
+            </div>
+            <div class="flip-card-back">
+              <h5 class="fw-bold mb-3">Telecom Services</h5>
+              <p>Empowering seamless connectivity for modern enterprises. AscusTech delivers robust, scalable, and 
+                telecommunication infrastructure that supports uninterrupted voice and data transmission. Our services encompass network architecture design, VoIP solutions, infrastructure deployment, and managed services to ensure consistent performance across operations.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- All Services Button -->
+    <div class="text-end mt-4">
+      <a href="service.html" class="btn btn-cta" >All Services</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ✅ Updated Contact Section -->
+<section id="contact" class="py-5 contact-section">
+  <div class="container">
+    <div class="row g-0 shadow-lg rounded overflow-hidden">
+
+      <!-- Left: Contact Form -->
+      <div class="col-md-7 bg-dark text-light p-5" data-aos="fade-right">
+        <h6 class="text-accent fw-bold mb-2" style="color: #00c7e6;">CONTACT US</h6>
+        <h2 class="fw-bold mb-4">Get In Touch</h2>
+        <form onsubmit="handleFormSubmit(event)">
+          <div class="row g-3 mb-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control contact-input" placeholder="Name" required>
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control contact-input" placeholder="E-Mail" required>
+            </div>
+            <div class="col-md-6">
+              <input type="text" class="form-control contact-input" placeholder="Phone Number">
+            </div>
+            <div class="col-md-6">
+              <input type="text" class="form-control contact-input" placeholder="Your Website">
+            </div>
+            <div class="col-12">
+              <textarea class="form-control contact-input" rows="4" placeholder="Your Message Here" ></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-cta mt-2">SUBMIT NOW</button>
+        </form>
+      </div>
+
+      <!-- Right: Glowing Info Panel -->
+      <div class="col-md-5 position-relative text-white p-4 d-flex flex-column justify-content-center contact-info-box-glow" id="image" data-aos="fade-left">
+        <div class="glow-overlay"></div>
+        <h5 class="fw-bold mb-3 z-1 position-relative">Contact Info</h5>
+        <p class="mb-2 z-1 position-relative">
+          <i class="bi bi-geo-alt-fill   me-2" style="color: #00c7e6;"></i>
+          <strong>Head Office</strong><br>
+          Hunter Quest, Madhapur, Hi-tech City,<br>
+          Hyderabad, Telangana - 500081
+        </p>
+        <p class="mb-2 z-1 position-relative">
+          <i class="bi bi-telephone-fill   me-2" style="color: #00c7e6;"></i>
+          <strong>Telephone</strong><br>
+          Ph: 040 6288 2303
+        </p>
+        <p class="mb-2 z-1 position-relative">
+          <i class="bi bi-envelope-fill  t me-2" style="color: #00c7e6;"></i>
+          <strong>Mail Us</strong><br>
+          info@ascustech.in
+        </p>
+        <p class="mb-0 z-1 position-relative">
+          <i class="bi bi-clock-fill   me-2" style="color: #00c7e6;"></i>
+          <strong>Opening Hours</strong><br>
+          Mon–Fri: 09:00–17:00
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Success Modal -->
+<div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white border-success">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" id="successModalLabel">Thank You!</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Your message has been successfully submitted. We’ll get back to you shortly.
+      </div>
+      <div class="modal-footer border-0">
+        <button type="button" class="btn btn-success" data-bs-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="footer-custom pt-5 pb-3 position-relative" style="background-image: url(./images/footer-background3.avif); background-position: 100%; background-repeat: no-repeat; background-size: cover;">
+  <div class="lines"></div>
+
+  <div class="container text-center " style="text-align: center;">
+    <div class="d-flex flex-column flex-md-row justify-content-between text-white ">
+      
+      <!-- Column 1: Contact Info -->
+      <div class="mb-4 mb-md-0" style="flex: 1; margin-right: 1rem;">
+        <h5 class="fw-bold" style="color: #00E676;">Contact Info</h5>
+        <ul class="list-unstyled small">
+          <li class="mb-2 continfo">
+            <i class="bi bi-geo-alt-fill text-success me-2"></i>
+            <a href="https://www.google.com/maps/place/Ascus+Tech+Private+Limited/@17.4438469,78.382041,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb915511adabeb:0x2949197266c1a460!8m2!3d17.4438418!4d78.3846213!16s%2Fg%2F11rvdbz_22?entry=ttu" target="_blank" class="text-decoration-none text-white">
+              Hunter Quest, Madhapur,<br>Hi-tech City, Hyderabad,<br>Telangana - 500081
+            </a>
+          </li>
+          <li class="mb-2 continfo">
+            <i class="bi bi-telephone-fill text-success me-2"></i>
+            <a href="tel:09032476555" class="text-decoration-none text-white">090324 76555</a>
+          </li>
+          <li class="mb-2 continfo">
+            <i class="bi bi-envelope-fill text-success me-2"></i>
+            <a href="mailto:info@anvitsolutions.in" class="text-decoration-none text-white">info@anvitsolutions.in</a>
+          </li>
+          <li class="mb-2 continfo1">
+            <i class="bi bi-clock-fill text-success me-2"></i>Mon - Sat: 9:00 AM - 5:00 PM
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="mb-4 mb-md-0" style="flex: 1; margin: 0 1rem;">
+        <h5 class="fw-bold" style="color: #00E676;">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2 continfo"><a href="index.html" class="text-decoration-none text-white">Home</a></li>
+          <li class="mb-2 continfo"><a href="about.html" class="text-decoration-none text-white">About</a></li>
+          <li class="mb-2 continfo"><a href="service.html" class="text-decoration-none text-white">Services</a></li>
+          <li class="mb-2 continfo"><a href="index.html#contact" class="text-decoration-none text-white">Contact</a></li>
+          <li class="mb-2 continfo"><a href="career.html" class="text-decoration-none text-white">Career</a></li>
+        </ul>
+      </div>
+    </div>
+
+ <!-- Bottom Footer -->
+<div class="border-top border-secondary pt-3 mt-4">
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row align-items-center justify-content-between ">
+      
+      <!-- Centered Text -->
+      <div class="flex-grow-1 text-center order-2 order-md-1 mt-2 mt-md-0" style="margin-left: 100px;">
+        <p class="mb-0  text-light small">
+          © 2025 Anvit Solutions. All rights reserved.
+        </p>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="order-1 order-md-2">
+        <div class="d-flex justify-content-center justify-content-md-end">
+          <a href="#" class="social-icon me-3" aria-label="Facebook"><i class="bi bi-facebook text-white"></i></a>
+          <a href="#" class="social-icon me-3" aria-label="Twitter"><i class="bi bi-twitter text-white"></i></a>
+          <a href="#" class="social-icon me-3" aria-label="LinkedIn"><i class="bi bi-linkedin text-white"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram text-white"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+  </div>
+</footer>
+
+
+ 
+
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  let prevScrollPos = window.pageYOffset;
+  const navbar = document.getElementById("mainNavbar");
+  window.addEventListener("scroll", function () {
+    const currentScrollPos = window.pageYOffset;
+    navbar.style.top = (prevScrollPos > currentScrollPos) ? "0" : "-100px";
+    prevScrollPos = currentScrollPos;
+  });
+
+  function animateText(id, text, delayOffset = 0, isHighlight = false, onComplete) {
+    const container = document.getElementById(id);
+    container.innerHTML = '';
+    text.split('').forEach((char, i) => {
+        const span = document.createElement('span');
+        span.textContent = char === ' ' ? '\u00A0' : char;  // 👈 this preserves spaces
+        span.style.animationDelay = `${(i * 50 + delayOffset)}ms`;
+        if (isHighlight) span.classList.add('highlight');
+        container.appendChild(span);
+    });
+    if (onComplete) {
+        setTimeout(onComplete, text.length * 50 + delayOffset + 300);
+    }
+  }
+
+
+  window.addEventListener('DOMContentLoaded', () => {
+    animateText('line1', 'EMPOWERING YOUR BUSINESS', 0, false, () => {
+      animateText('line2', 'WITH SMART SOLUTIONS', 200, true, () => {
+        const btn = document.querySelector('.fade-in-btn');
+        btn.style.display = 'inline-block';
+        setTimeout(() => btn.classList.add('show'), 100);
+      });
+    });
+  });
+</script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: false,
+    mirror: true,
+    duration: 800,
+    easing: 'ease-in-out'
+  });
+</script>
+
+<script>
+  function handleFormSubmit(event) {
+    event.preventDefault(); // Prevent page reload
+
+    // Show the Bootstrap modal
+    var myModal = new bootstrap.Modal(document.getElementById('successModal'));
+    myModal.show();
+
+    // Reset form fields
+    event.target.reset();
+  }
+
+</script>
+
+</body>
+</html>
